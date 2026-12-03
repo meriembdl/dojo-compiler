@@ -1,0 +1,82 @@
+-- DOJO test program: functions, variables, I/O, conditions, loops, casts
+
+Void banner ^_ _^
+    Kiai "=== DOJO TEST ==="
+Osaekomi
+
+Soto square ^_ Soto n _^
+    Seoi-nage n * n
+Osaekomi
+
+Soto sumsquares ^_ Soto a | Soto b _^
+    Seoi-nage square ^_ a _^ + square ^_ b _^
+Osaekomi
+
+Uchi average ^_ Soto a | Soto b _^
+    Uchi sum : a + b
+    Seoi-nage sum / 2.0
+Osaekomi
+
+Soto isadult ^_ Soto age _^
+    Soto result : 0
+    Renrakuwaza ^_ age >= 18 _^
+        result ~ 1
+    Osaekomi
+    Seoi-nage result
+Osaekomi
+
+Void announce ^_ Kochi name | Soto power _^
+    Kiai name + " has power:"
+    Kiai power
+Osaekomi
+
+hajime
+    banner ^_ _^
+
+    Kochi fighter : ""
+    Soto total : 0
+    Soto round : 0
+    Uchi ratio : 9.5
+    Chi grade : 'A'
+
+    Kiai "Enter your name:"
+    Ukemi fighter
+
+    Tomoe-nage ^_ round < 10 _^
+        Renrakuwaza ^_ round == 7 _^
+            Kuzushi
+        Osaekomi
+        total ~ total + round
+        round /+
+    Osaekomi
+
+    announce ^_ fighter | total _^
+
+    Soto sq : sumsquares ^_ 3 | 4 _^
+    Kiai "Sum of squares:"
+    Kiai sq
+
+    Kiai "Average:"
+    Kiai average ^_ 7 | 10 _^
+
+    Soto score : (total + 4) * 2 - 6 % 4
+    Kiai "Score: " + (score /tai-otchi/ Kochi)
+
+    Uchi precise : total /tai-otchi/ Uchi
+    Soto code : grade /tai-otchi/ Soto
+    Kiai code
+
+    Soto adult : isadult ^_ 20 _^
+    Renrakuwaza ^_ total >= 10 AND NOT (round > 20) _^
+        Kiai "Victory!"
+    Kaeshi
+        Kiai "Keep training!"
+    Osaekomi
+
+    Renrakuwaza ^_ adult == 1 OR score < 0 _^
+        Kiai "Adult fighter"
+    Osaekomi
+
+    total /-
+    Kiai total
+matte
