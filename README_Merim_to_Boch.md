@@ -1,11 +1,4 @@
-# DOJO — Lexer and Semantic Layer: Guide for Person B (parser)
-
-Written by Person A. It covers what the lexer gives you, every `sem_*` function you call from `parser.y`, and a grammar skeleton you can copy.
-
-Files from A: `lexer.l`, `sem.h`, `sem.c`, `symtab.h`, `symtab.c`, `errors.h`, `errors.c`.
-Files from you: `parser.y`, `main.c`, `Makefile`, `tests/`.
-
----
+# DOJO — Lexer and Semantic Layer: Guide for OMAR (parser)
 
 ## 1. Quick summary
 
